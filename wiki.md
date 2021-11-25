@@ -1,0 +1,1 @@
+https://terrariamods.fandom.com/wiki/JoJoStands
